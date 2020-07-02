@@ -1,4 +1,4 @@
-## ![NHaystack](docs/tag.png) NHaystack
+## NHaystack
 
 NHaystack is an open-source [Niagara4](https://www.tridium.com/en/products-services/niagara4)
 module that enables Niagara stations (JACE and WebSupervisor) to act as either servers
