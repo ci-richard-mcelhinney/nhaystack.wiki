@@ -10,6 +10,8 @@ TODO :)
 ## Step 2 - Execute an 'alarmRead' to retrieve the open alarms
 TODO :) 
 
+https://localhost/haystack/alarmRead?id=@C.HaystackStation.NumericWritable
+
 # Current limitations
 1. Single alarm extenstion supported per Control Point.  The 'alarmRead' Op will only look for a single alarm extension on a Niagara Control Point.  When looking for alarms for a Control Point, the Op will scan all the point extensions on a Niagara Control Point and it will look for alarms on the first Alarm Extension it finds.  If there are no alarm extensions on a given point an empty Grid will be returned.
 
