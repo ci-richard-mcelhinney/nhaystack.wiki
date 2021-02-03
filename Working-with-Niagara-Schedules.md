@@ -42,7 +42,7 @@ Note that the 'pointWrite' Op only works against a single Niagara point at a tim
 When executing this request, assuming the schedule has been configured with regular weekly events, a Zinc Grid will be returned in serialized text format with something similar to the following:
 
     ver:"3.0"
-    scheduleGrid,dis,schedule
+    scheduleGrid,tz,dis,enum,schedule
     ver:"3.0"
     end,val,weekdays,start,dates
     06:00:00,T,"0",04:30:00,"N"
@@ -53,4 +53,4 @@ When executing this request, assuming the schedule has been configured with regu
     18:30:00,T,"4",02:30:00,"N"
     12:00:00,T,"5",02:30:00,"N"
     15:30:00,T,"6",08:30:00,"N"
-    ,"BooleanSchedule",M
+    ,"Australia/Sydney","BooleanSchedule","false,true",M
