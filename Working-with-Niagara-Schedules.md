@@ -7,7 +7,7 @@ Since 3.0.4
 * String Schedule
 * Boolean Schedule
 
-onto a wiresheet.  Once a user has configured the weekly schedule events and rebuilt the 'nhaystack' cache it is now possible to use the Haystack REST API to read the events.  Note, at this time only weekly schedule events are supported, Special Events such as public holidays are not yet supported or reported via the Haystack REST API. 
+onto a wiresheet.  Once a user has configured the weekly schedule events and rebuilt the 'nhaystack' cache it is now possible to use the  REST API to read the events.  Note, at this time only weekly schedule events are supported, Special Events such as public holidays are not yet supported or reported via the nhaystack REST API. 
 
 # How to interact with schedules via REST
 ## Step 1 - Identify a schedule
@@ -20,7 +20,7 @@ It is also possible to use one of the implied tags on the schedule when doing qu
 _type="schedule:BooleanSchedule"_
 
 ## Step 2 - Execute a 'read' against the schedule
-The next step is to try and to execute the standard 'read' Op against a schedule.  As discussed above it is important to be able to identify a schedule or schedules in the Niagara Station.  There are a few examples below that demonstrate different ways to do a read on a schedule:
+The next step is to try and to execute the standard 'read' Op against a schedule using a HTTP GET request.  As discussed above it is important to be able to identify a schedule or schedules in the Niagara Station.  There are a few examples below that demonstrate different ways to do a read on a schedule:
 
 * _https://localhost/haystack/read?filter=schedule_
 * _https://localhost/haystack/read?filter=type=="schedule:BooleanSchedule"_
