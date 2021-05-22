@@ -1,9 +1,9 @@
 ## NHaystack
 
-NHaystack is an open-source [Niagara4](https://www.tridium.com/en/products-services/niagara4)
+NHaystack is an open-source [Niagara4](https://www.tridium.com/us/en/Products/niagara)
 module that enables Niagara stations (JACE and WebSupervisor) to act as either servers
 _or_ clients in the [Project Haystack](http://project-haystack.org) format, via 
-a [RESTful](http://project-haystack.org/doc/Rest) protocol.  Using NHaystack, 
+a [RESTful](https://project-haystack.org/doc/docHaystack/HttpApi) protocol.  Using NHaystack, 
 external applications receive data that includes essential meta data (tags) 
 to describe the meaning of the data. 
 
@@ -78,7 +78,6 @@ corresponds to the version of Niagara 4 you are using.  The new version of
 later version and a patched 'haystack-rt.jar' file is not available then 
 most likely this means that the version you are using already has the 
 appropriate modifications to that module.
-
 
 If the Niagara 4 installation is a Web Supervisor then all you need to 
 do is restart any running stations on the platform, connect to the stations 
