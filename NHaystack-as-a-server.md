@@ -8,7 +8,7 @@ of your station.
 This is all you need to do to get rolling.  Your station is now automatically
 serving up all its ControlPoint objects and Histories as haystack 
 `point` [recs][rec], via the 
-[Haystack REST Api](http://project-haystack.org/doc/Rest). 
+[Haystack REST Api](https://project-haystack.org/doc/docHaystack/HttpApi). 
 Many of the tags that are defined as being associated with `points`, like 
 `kind`, `unit`, `tz`, `his`, `cur`, etc. are automatically generated for you.
 
