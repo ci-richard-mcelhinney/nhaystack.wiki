@@ -27,7 +27,7 @@ connected.  Once connectivity has been established, you can go to the "points"
 and "histories" folders of the NHaystackServer object, and discover points and 
 histories just like any other Niagara driver.
 
-Note that currently, the driver imports ["Str" points](http://project-haystack.org/tag/point)
+Note that currently, the driver imports ["Str" points](https://project-haystack.org/doc/docHaystack/Points)
 as Baja BStringPoint and BStringWritable objects, even if the haystack point
 has an enum tag which specifies a list allowable values.  BEnumPoint and 
 BEnumWritable objects are currently not created by the driver.  Instead, the 
