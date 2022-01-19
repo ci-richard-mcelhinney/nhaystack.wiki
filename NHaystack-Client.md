@@ -61,4 +61,26 @@ to which it will write its historical data. There are three ways this can be
 done.
 
 ##### 7.1.1
-BLAH
+The lowest-common denominator method here is to use a standard Project
+Haystack client to get a list of valid points from your server, then manually
+copying the `id` of each `point` into the `Id` field on the Add form.
+
+This should work for any Project Haystack server. The `point` is assumed to
+carry a `his` tag, be of the correct `kind` for the type of history being
+exported, and either carries a `tz` tag matching that of the history, or is on
+a server that supports time-zone conversion.
+
+For more detail on tagging assumptions, see section 7.1.2 below.
+
+##### 7.1.2 Automatic look-up using `nstation` and `nhistoryid`
+Depending on the Project Haystack server, it may be easier to retrieve a list
+of histories from the station and tag the points so the station can find them.
+Such a list can be obtained from Workbench via the following procedure:
+
+
+1.     Double click on your station's "History" space (it'll take you to a chart view)
+1.     Press CTRL+L to bring up the ORD dialogue
+1.     At the end of the text field (after `history:`), add `bql:select id, recordType, timeZone from /`
+1.     From the File menu, select Export.
+1.     Choose "Text to CSV" and "Save to File"
+1.     Enter the path where you want the file and click OK.
