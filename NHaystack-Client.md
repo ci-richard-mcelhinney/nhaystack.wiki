@@ -98,3 +98,9 @@ The `point` will also need to have `kind` and `tz` setup properly:
 * Histories of type `history:BooleanTrendRecord` should be tagged with `kind=="Bool"`
 * Histories of type `history:EnumTrendRecord` should be tagged `enum` (Str) with a comma-separated list of valid enum values
 * Histories of other types should be tagged with `kind=="Str"`
+
+##### 7.1.3 Automatic creation of points
+If the server supports the `createRec` call, then points will be automatically
+created on the Project Haystack server. The station will issue a HTTP POST
+instruction to the server's `createRec` endpoint with a single-row grid
+containing the following columns:
