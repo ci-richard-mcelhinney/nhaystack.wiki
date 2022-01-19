@@ -79,8 +79,8 @@ Such a list can be obtained from Workbench via the following procedure:
 
 
 1.     Double click on your station's "History" space (it'll take you to a chart view)
-1.     Press CTRL+L to bring up the ORD dialogue
-1.     At the end of the text field (after `history:`), add `bql:select id, recordType, timeZone from /`
-1.     From the File menu, select Export.
-1.     Choose "Text to CSV" and "Save to File"
-1.     Enter the path where you want the file and click OK.
+2.     Press CTRL+L to bring up the ORD dialogue
+3.     At the end of the text field (after `history:`), add `bql:select id, recordType, timeZone from /`
+4.     From the File menu, select Export.
+5.     Choose "Text to CSV" and "Save to File"
+6.     Enter the path where you want the file and click OK.
