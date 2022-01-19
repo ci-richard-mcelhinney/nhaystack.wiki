@@ -84,3 +84,17 @@ Such a list can be obtained from Workbench via the following procedure:
 4.     From the File menu, select Export.
 5.     Choose "Text to CSV" and "Save to File"
 6.     Enter the path where you want the file and click OK.
+
+Filter out of that list the histories you want to upload. To associate a
+history in this list to a point in your asset model, tag the point with the
+following two tags:
+
+* nstation (Str): should be thename of your Niagara station (as seen in the brackets in the Workbench navigation tree, e.g. `mystation`)
+* nhistoryid (Str): should be the ID of the history taken from your BQL query dump
+
+The `point` will also need to have `kind` and `tz` setup properly:
+
+* Histories of type `history:NumericTrendRecord` should be tagged with `kind=="Number"`.  Ideally these should also be tagged `unit` (Str) with an appropriate Project Haystack unit
+* Histories of type `history:BooleanTrendRecord` should be tagged with `kind=="Bool"`
+* Histories of type `history:EnumTrendRecord` should be tagged `enum` (Str) with a comma-separated list of valid enum values
+* Histories of other types should be tagged with `kind=="Str"`
