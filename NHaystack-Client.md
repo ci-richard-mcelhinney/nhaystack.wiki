@@ -75,7 +75,7 @@ Depending on the Project Haystack server, it may be easier to retrieve a list of
 
 1.     Double click on your station's "History" space (it'll take you to a chart view)
 2.     Press CTRL+L to bring up the ORD dialogue
-3.     At the end of the text field (after `history:`), add `bql:select id, recordType, timeZone from /`
+3.     At the end of the text field (after `history:|`), add `bql:select id, recordType, timeZone from /`
 4.     From the File menu, select Export.
 5.     Choose "Text to CSV" and "Save to File"
 6.     Enter the path where you want the file and click OK.
