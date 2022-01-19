@@ -104,3 +104,20 @@ If the server supports the `createRec` call, then points will be automatically
 created on the Project Haystack server. The station will issue a HTTP POST
 instruction to the server's `createRec` endpoint with a single-row grid
 containing the following columns:
+
+* `name` (Str): This will be the name of the control point, or if that's not known, the name of the history.
+* `dis` (Str): This will be the Display Name of the control point (or history), or if those are blank/null/not known, the `name` of the new point.
+* `point` (Marker)
+* `his` (Marker)
+* `kind` (Str): The point kind; one of `Str`, `Bool` or `Number`, depending on the type of history being exported.
+* `tz` (Str): The timezone of the history (this is set in the Add dialogue, default is automatically determined from the history database).
+* `axStation` (Str): The name of the Niagara station exporting the history
+* `axHistoryId` (Str): The ID of the history being exported
+* `axSlotPath` (Str): If known, the slot path of the control point (may be omitted if not known).
+* `unit` (Str): If known and history is a `NumericTrendRecord`, the measurement unit for the control point
+* `enum` (Str): If known and history is a `EnumTrendRecord`, the list of valid enumeration values for the control point
+
+It is assumed that `siteRef` and `equipRef` are optional and can be filled in
+later via other CRUD ops by the end user. The `axStation` and `axHistoryId`
+should be used to obtain listings of the orphaned point entities so they can
+be associated with the correct `site` and `equip`.
