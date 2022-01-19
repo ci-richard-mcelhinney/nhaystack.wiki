@@ -89,7 +89,7 @@ Filter out of that list the histories you want to upload. To associate a
 history in this list to a point in your asset model, tag the point with the
 following two tags:
 
-* nstation (Str): should be thename of your Niagara station (as seen in the brackets in the Workbench navigation tree, e.g. `mystation`)
+* nstation (Str): should be the name of your Niagara station (as seen in the brackets in the Workbench navigation tree, e.g. `mystation`)
 * nhistoryid (Str): should be the ID of the history taken from your BQL query dump
 
 The `point` will also need to have `kind` and `tz` setup properly:
@@ -111,13 +111,35 @@ containing the following columns:
 * `his` (Marker)
 * `kind` (Str): The point kind; one of `Str`, `Bool` or `Number`, depending on the type of history being exported.
 * `tz` (Str): The timezone of the history (this is set in the Add dialogue, default is automatically determined from the history database).
-* `axStation` (Str): The name of the Niagara station exporting the history
-* `axHistoryId` (Str): The ID of the history being exported
-* `axSlotPath` (Str): If known, the slot path of the control point (may be omitted if not known).
+* `nstation` (Str): The name of the Niagara station exporting the history
+* `nhistoryid` (Str): The ID of the history being exported
+* `nslotpath` (Str): If known, the slot path of the control point (may be omitted if not known).
 * `unit` (Str): If known and history is a `NumericTrendRecord`, the measurement unit for the control point
 * `enum` (Str): If known and history is a `EnumTrendRecord`, the list of valid enumeration values for the control point
 
 It is assumed that `siteRef` and `equipRef` are optional and can be filled in
-later via other CRUD ops by the end user. The `axStation` and `axHistoryId`
+later via other CRUD ops by the end user. The `nstation` and `nhistoryid`
 should be used to obtain listings of the orphaned point entities so they can
 be associated with the correct `site` and `equip`.
+
+#### 7.2 Fine tuning payload sizes
+The number of records exported at a time can be tuned by configuring the
+Upload Size. This is a count of the number of rows used in each `hisWrite`
+request. It defaults to 10000, which depending on the server may work, or may
+result in a "Request Entity Too Large" error message from the server.
+
+In such cases, the driver will automatically divide this value by two and try
+again, so if the server experiences difficulty processing the set number of
+records, you'll see smaller payloads (5000, 2500, 1250, etc) attempted. (It
+will not go any smaller than 1 record.)
+
+You can manually set this value to any payload size suits your requirements.
+
+#### 7.3 Setting an alternate start point
+By default, exports begin at the very first record in the history. This can
+be configured via the "Upload From Time" field. This specifies the start
+point for the very next export task.
+
+It can be used to "skip over" invalid data that was captured during the
+commissioning process, as well as to re-upload data in the event that data is
+lost or corrupted on the upstream Project Haystack server.
