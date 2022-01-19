@@ -56,27 +56,22 @@ you with a list of all the histories on the station.
 After selecting the histories of interest, click Add, and you'll be presented
 with a dialogue box listing the histories and the options to be set.
 
-From this form, each history must be associated with the Ref of the point
-to which it will write its historical data. There are three ways this can be
-done.
+From this form, each history in the Niagara station must be associated with the unique Ref of the point
+in the remote Project Haystack server to which it will write its historical data. 
+There are three ways this can be done.
 
 ##### 7.1.1
-The lowest-common denominator method here is to use a standard Project
-Haystack client to get a list of valid points from your server, then manually
-copying the `id` of each `point` into the `Id` field on the Add form.
+The lowest-common denominator method here is to use a standard Project Haystack client to get a list of valid points from your server, then manually copying the `id` of each `point` into the `Id` field on the Add form.
 
-This should work for any Project Haystack server. The `point` is assumed to
-carry a `his` tag, be of the correct `kind` for the type of history being
-exported, and either carries a `tz` tag matching that of the history, or is on
-a server that supports time-zone conversion.
+***** **Question: should this be added into Niagara so a list of `points` in the remote Project Haystack server can be retrieved and then these manually matched?  Or do you assume retrieving the list of `points` is done outside of Niagara?**
+
+This should work for any Project Haystack server. The `point` in the remote Project Haystack server is assumed to
+carry a `his` tag, be of the correct `kind` for the type of history being exported, and either carries a `tz` tag matching that of the history, or is on a server that supports time-zone conversion.
 
 For more detail on tagging assumptions, see section 7.1.2 below.
 
 ##### 7.1.2 Automatic look-up using `nstation` and `nhistoryid`
-Depending on the Project Haystack server, it may be easier to retrieve a list
-of histories from the station and tag the points so the station can find them.
-Such a list can be obtained from Workbench via the following procedure:
-
+Depending on the Project Haystack server, it may be easier to retrieve a list of histories from the station and tag the points so the station can find them. Such a list can be obtained from Workbench via the following procedure:
 
 1.     Double click on your station's "History" space (it'll take you to a chart view)
 2.     Press CTRL+L to bring up the ORD dialogue
