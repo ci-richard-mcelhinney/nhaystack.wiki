@@ -39,3 +39,23 @@ enum tag is stored as a 'range' facet on the N4 ControlPoint.
 [cur]: http://project-haystack.org/tag/cur
 [curStatus]: http://project-haystack.org/tag/curStatus
 [curVal]: http://project-haystack.org/tag/curVal
+
+### New Proposal
+
+#### 7.1 Exporting history to another Project Haystack server
+The NHaystack client can be used to push history (or time series)data 
+stored on the Niagara station to an upstream Project Haystack-compatible 
+server. This feature is an optional feature for a Project Haystack server
+to implement.
+
+The NHaystack History Export Manager can be found by right-clicking on
+Histories beneath your Project Haystack server instance and selecting Views ->
+NHaystack History Export Manager. From here, clicking Discover will present
+you with a list of all the histories on the station.
+
+After selecting the histories of interest, click Add, and you'll be presented
+with a dialogue box listing the histories and the options to be set.
+
+From this form, each history must be associated with the Ref of the point
+to which it will write its historical data. There are three ways this can be
+done.
