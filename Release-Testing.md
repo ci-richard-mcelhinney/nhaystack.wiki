@@ -12,7 +12,7 @@
 ## About Op
 | Step | URL                                                           | Expected Result | 
 |------|---------------------------------------------------------------|-----------------|
-| 1    | http://<host address>:<TCP port>/haystack/about               |                 |
+| 1    | http://{host address}:{TCP port}/haystack/about               |                 |
 
 ## Ops Op
 
