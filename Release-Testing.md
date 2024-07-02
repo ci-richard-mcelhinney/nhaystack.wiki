@@ -10,9 +10,9 @@
 * Knowledge of the TCP port the Web Server is running on (defaults to 80).
 
 ## About Op
-| Step | URL                                                           | Expected Result | 
-|------|---------------------------------------------------------------|-----------------|
-| 1    | http://{ip address}:{port}/haystack/about                     |                 |
+| Step | URL                                                  | Expected Result (link is not real data, to be changed)               | 
+|------|------------------------------------------------------|----------------------------------------------------------------------|
+| 1    | http://{ip address}:{port}/haystack/about            |[about.zinc](https://github.com/user-attachments/files/16062841/b.txt)|
 
 ## Ops Op
 | Step | URL                                                           | Expected Result | 
