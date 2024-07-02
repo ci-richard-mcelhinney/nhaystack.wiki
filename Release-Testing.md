@@ -15,6 +15,9 @@
 | 1    | http://{ip address}:{port}/haystack/about                     |                 |
 
 ## Ops Op
+| Step | URL                                                           | Expected Result | 
+|------|---------------------------------------------------------------|-----------------|
+| 1    | http://{ip address}:{port}/haystack/ops                       |                 |
 
 ## File types Op
 
